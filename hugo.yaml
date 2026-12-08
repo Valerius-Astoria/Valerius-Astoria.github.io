@@ -7,6 +7,6 @@ params:
     Title: Hi there 👋
     Content: I’m Yiming Wang, and I write about what I’m learning in machine learning and software engineering.
 
-socialIcons: # optional
-  - name: github
-    url: https://github.com/Valerius-Astoria
+  # socialIcons:
+  #   - name: github
+  #     url: https://github.com/Valerius-Astoria
