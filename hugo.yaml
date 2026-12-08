@@ -5,7 +5,7 @@ theme: ["PaperMod"]
 params:
   homeInfoParams:
     Title: Hi there 👋
-    Content: My name is Yiming Wang, and I share my insights on Machine Learning and SoftwarEngineering here
+    Content: I’m Yiming Wang, and I write about what I’m learning in machine learning and software engineering.
 
 socialIcons: # optional
   - name: github
