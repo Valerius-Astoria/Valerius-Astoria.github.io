@@ -2,3 +2,11 @@ baseURL: https://valerius-astoria.github.io/
 locale: en-us
 title: Yiming's Blog
 theme: ["PaperMod"]
+params:
+  homeInfoParams:
+    Title: Hi there 👋
+    Content: My name is Yiming Wang, and I share my insights on Machine Learning and SoftwarEngineering here
+
+socialIcons: # optional
+  - name: github
+    url: https://github.com/Valerius-Astoria
