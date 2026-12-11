@@ -1,0 +1,10 @@
+.math-display {
+    overflow-x: auto;
+    margin-block: 1em;
+}
+
+.math-display > .katex-display {
+    inline-size: max-content;
+    min-inline-size: 100%;
+    margin: 0;
+}

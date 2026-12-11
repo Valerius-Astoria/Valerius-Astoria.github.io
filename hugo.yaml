@@ -10,3 +10,14 @@ params:
   # socialIcons:
   #   - name: github
   #     url: https://github.com/Valerius-Astoria
+
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          inline:
+            - ['$', '$']
+          block:
+            - ['$$', '$$']
