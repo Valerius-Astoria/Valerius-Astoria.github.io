@@ -1,11 +1,11 @@
 ---
 date: '2026-12-08T17:52:55+08:00'
 draft: false
-title: 'Linear Regression'
+title: 'Linear Regression - The Choice of The Cost Function'
 ---
 Linear regression predicts a continuous target as a weighted sum of input features plus an intercept. Why fit the model by minimizing squared errors? One answer comes from maximum likelihood under a Gaussian noise model.
 
-## The linear model
+##### The linear model
 
 Let $x_1, \ldots, x_d$ be the $d$ input features for a single example. The model predicts the target $y$ as
 
@@ -21,7 +21,7 @@ $$
 h_\theta(x) = \sum_{j=0}^{d} \theta_j x_j = \theta^\top x.
 $$
 
-## A Gaussian noise model
+##### A Gaussian noise model
 
 Suppose we observe $n$ training examples $(x^{(i)}, y^{(i)})$, indexed by $i = 1, \ldots, n$. We model each target as the sum of the linear prediction and an error term $\epsilon^{(i)}$ that captures variation the model does not explain.
 
@@ -37,7 +37,7 @@ p(y^{(i)} \mid x^{(i)}; \theta, \sigma^2)
 \exp\left(-\frac{(y^{(i)} - \theta^\top x^{(i)})^2}{2\sigma^2}\right).
 $$
 
-## From maximum likelihood to least squares
+##### From maximum likelihood to least squares
 
 Let $X$ denote the matrix of training inputs, with row $i$ equal to $(x^{(i)})^\top$, and let $\mathbf{y}$ collect the observed targets. With $\sigma^2$ fixed, the likelihood $L(\theta)$ is the joint conditional density evaluated at $\mathbf{y}$ and viewed as a function of $\theta$. Conditional independence lets us factor it across examples.
 
